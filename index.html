@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Outfit Check</title>
+  <meta name="description" content="Drop a photo, get color theory feedback on your outfit.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Outfit Check</h1>
+    <p class="tagline">Drop a photo. Get color theory feedback.</p>
+
+    <div id="upload-view">
+      <div id="drop-zone">
+        <p class="drop-text">Drop an outfit photo or click to browse</p>
+      </div>
+      <input type="file" id="file-input" accept="image/*" hidden>
+      <div class="upload-actions">
+        <button id="camera-btn">Take Photo</button>
+      </div>
+    </div>
+
+    <div id="results-view" class="hidden">
+      <div class="results-header">
+        <div class="score-display">
+          <div id="overall-score">—</div>
+          <div id="score-label">Score</div>
+        </div>
+        <div class="results-actions">
+          <button id="export-btn">Copy Palette</button>
+          <button id="new-btn" class="btn-primary">New Photo</button>
+        </div>
+      </div>
+
+      <div class="preview-section">
+        <div>
+          <img id="preview-img" alt="Outfit preview">
+        </div>
+        <div class="wheel-container">
+          <canvas id="wheel"></canvas>
+        </div>
+      </div>
+
+      <h2>Extracted Colors</h2>
+      <div id="palette"></div>
+
+      <h2>Color Harmony</h2>
+      <div class="section" id="harmony-rules"></div>
+
+      <h2>Seasonal Color Type</h2>
+      <div class="section" id="season"></div>
+
+      <h2>Contrast Check</h2>
+      <div class="section" id="contrast-issues"></div>
+
+      <h2>Suggestion</h2>
+      <div class="section" id="suggestion"></div>
+    </div>
+
+    <footer>
+      <a href="https://github.com/Noontech-ops/outfit-check">outfit-check</a> — color theory for your closet
+    </footer>
+  </div>
+
+  <script src="colors.js"></script>
+  <script src="harmony.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
